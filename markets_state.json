@@ -1,7 +1,14 @@
 {
   "last_discord_message_id": null,
   "last_weekly_digest": null,
-  "latest_market_index": {},
+  "latest_market_index": {
+    "1": "2026-12-05-gordonvale-cottage-markets-e86d48ad",
+    "2": "2026-12-05-kuranda-markets-weekend-option-5de030d3",
+    "3": "2026-12-06-palm-cove-markets-af04f47c",
+    "4": "2026-12-12-smithy-community-markets-fcf5a440",
+    "5": "2026-12-12-kuranda-markets-weekend-option-9f997bdb",
+    "6": "2026-12-13-handcraft-markets-14066020"
+  },
   "sent_reminders": {},
   "watched_market_ids": []
 }
